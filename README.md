@@ -10,7 +10,7 @@ NetBSD's `ctwm` configuration adapted to work directly on FreeBSD, keeping the s
 
 1. Install the required packages:
    ```sh
-   pkg install ctwm bsdtetris mixertui ico numlockx xedit glx-utils
+   pkg install ctwm bsdtetris mixertui ico numlockx xedit glx-utils spleen-font
    ```
 
 2. Copy the configuration files to your home directory:

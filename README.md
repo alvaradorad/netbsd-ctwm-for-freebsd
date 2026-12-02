@@ -2,6 +2,10 @@
 
 NetBSD's `ctwm` configuration adapted to work directly on FreeBSD, keeping the same file organization as the original.
 
+<img width="1366" height="768" alt="captura1" src="https://github.com/user-attachments/assets/f3087b84-9d83-4b46-856d-4cef780d4571" />
+<img width="1366" height="768" alt="captura2" src="https://github.com/user-attachments/assets/bc0355c1-c7a9-4bc2-8823-e816eaa9f7d6" />
+
+
 ## Setup
 
 1. Install the required packages:

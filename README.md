@@ -2,6 +2,12 @@
 
 NetBSD's `ctwm` configuration adapted to work directly on FreeBSD, keeping the same file organization as the original.
 
+## Screenshots
+
+![Desktop layout](captura1.png)
+
+![2x2 terminal grid](captura2.png)
+
 ## Setup
 
 1. Install the required packages:
